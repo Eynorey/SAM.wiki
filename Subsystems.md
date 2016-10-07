@@ -3,6 +3,7 @@
 * skills (what can you do well?)
 * credits (your (hazelnuts/smarties) account)
 * ranking (your reliability in the community)
+
 ### Dashboard ###
 * skill tree
 * tutor 
@@ -11,6 +12,7 @@
 * student
   * recommended courses
   * scheduled courses
+
 ### Database ###
 * users
 * courses
