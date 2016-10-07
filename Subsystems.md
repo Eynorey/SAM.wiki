@@ -1,3 +1,5 @@
+# Functionality #
+
 ### User system: ###
 * profile (personal data, such as name, University, contact data, age, faculty, semester, degree) 
 * skills (what can you do well?)
@@ -5,19 +7,32 @@
 * ranking (your reliability in the community)
 
 ### Dashboard ###
-* skill tree
-* tutor 
+* skill tree (overview of your skills)
+* tutor (functionalities as a tutor)
   * recommended courses
   * scheduled courses
-* student
+  * ...
+* student (functionalities as a student)
   * recommended courses
   * scheduled courses
+  * ...
 
-### Database ###
+# Tech #
+
+### Model ###
 * users
 * courses
 
- 
+### Controller ###
+* find course recommendations
+* create a skill tree based on user data
+* create a schedule based on approved courses  
+* compute user ranking based on teaching/learning quality and number of courses offered
+
+### View ###
+* Backend-communication
+* user interface
+
 
 
 
