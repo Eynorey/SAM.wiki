@@ -1,7 +1,8 @@
 ## Abbreviations
 * ***SAM*** - Skill Access Manager
 * ***SRS*** - Software Requirements Specification
-*  
+* ***GUI*** - graphical user interface
+* 
 
 ***
 
